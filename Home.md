@@ -1,6 +1,6 @@
 # Bash notIfi Google Translate
 ## Descrizione
-bigt consente la traduzione di parole o frasi da riga di comando usando Google translate per ottenere la traduzione.
+bigt consente la traduzione di parole o frasi da riga di comando o in modalità gui, usando Google translate per ottenere la traduzione.
 ## Install
 L'installazione consiste solo nel dare i privilegi di eseguibile al file bigt tramite `chmod +x ./bigt` e copiare il file nella directory dove si hanno i propri eseguibili ad esempio `sudo cp ./bigt /usr/bin/bigt`
 ## How To
