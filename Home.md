@@ -25,5 +25,5 @@ Se invece di visualizzare a terminale il risultato della traduzione volessimo un
 `$ bigt -s it -d en -x` o `$ bigt --srclang it --dstlang en --text testo --xsel`<br/>
 Se abbiamo selezionato una porzione di testo usando il flag -x sarà tradotto il testo selezionato
 ***
-`$ bigt -d it -x -n` o `$ bigt --srclang it --dstlang en --text testo --xsel --notify`<br/>
+`$ bigt -d it -x -n` o `$ bigt --dstlang en --text testo --xsel --notify`<br/>
 questa modalità è molto utile da essere assegnata ad una scorciatoia di tastiera, una volta selezionato il testo e premuta la combinazione di tasti verrà eseguito lo script che rileverà il linguaggio in ingresso lo tradurrà nel linguaggio voluto e lo mostrerà tramite notifica.
