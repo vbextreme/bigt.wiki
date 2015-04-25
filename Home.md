@@ -2,7 +2,7 @@
 ## Descrizione
 bigt consente la traduzione di parole o frasi da riga di comando o in modalità gui, usando Google translate per ottenere la traduzione.
 ## Install
-L'installazione consiste solo nel dare i privilegi di eseguibile al file bigt tramite `chmod +x ./bigt` e copiare il file nella directory dove si hanno i propri eseguibili ad esempio `sudo cp ./bigt /usr/bin/bigt`
+L'installazione consiste solo nel dare i privilegi di esecuzione al file bigt tramite `chmod +x ./bigt` e copiare il file nella directory dove si hanno i propri eseguibili ad esempio `sudo cp ./bigt /usr/bin/bigt`
 ## How To
 `$ bigt`<br/>
 Lanciando bigt senza argomenti si otterrà i vari comandi di utilizzo scritti sotto forma di reference, ottimo per ricordarsi i vari flags.<br/>
